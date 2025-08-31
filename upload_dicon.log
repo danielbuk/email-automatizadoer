@@ -1,0 +1,169 @@
+2025-08-31 16:08:38,216 - INFO - === INICIANDO UPLOAD DICON.PDF ===
+2025-08-31 16:08:38,227 - ERROR - Erro ao configurar Google Drive: Client secrets must be for a web or installed app.
+2025-08-31 16:08:38,227 - ERROR - Falha ao configurar Google Drive. Abortando...
+2025-08-31 16:10:32,284 - INFO - === INICIANDO UPLOAD DICON.PDF ===
+2025-08-31 16:10:32,345 - INFO - file_cache is only supported with oauth2client<4.0.0
+2025-08-31 16:10:34,090 - INFO - Pasta 'DICON_PDFs' criada (ID: 1jrjdn1N-M-vfOgS96AEZJRcEk4j-tBrz)
+2025-08-31 16:10:34,091 - INFO - Conexão com Google Drive configurada com sucesso!
+2025-08-31 16:10:34,091 - INFO - Conectando ao servidor de email...
+2025-08-31 16:10:34,975 - INFO - Conexão com email estabelecida com sucesso!
+2025-08-31 16:10:35,213 - INFO - Encontrados 210 emails na caixa de entrada
+2025-08-31 16:10:35,213 - INFO - Verificando os últimos 100 emails...
+2025-08-31 16:10:35,809 - INFO - [ENCONTRADO] Email com DICON.PDF encontrado!
+2025-08-31 16:10:35,809 - INFO -    Assunto: ESTOQUE ATUALIZADO - DICON 
+2025-08-31 16:10:35,809 - INFO -    Data: Fri, 29 Aug 2025 08:45:37 -0300
+2025-08-31 16:10:35,809 - INFO -    De: <faturamentoqueimados@vilogrio.com.br>
+2025-08-31 16:10:35,812 - INFO - DICON.PDF baixado: C:\Users\danie\AppData\Local\Temp\tmpooi6mwkk.pdf
+2025-08-31 16:10:35,813 - INFO - Tamanho do arquivo: 103,844 bytes (101.4 KB)
+2025-08-31 16:10:36,047 - INFO - Criando novo arquivo...
+2025-08-31 16:10:38,143 - WARNING - Encountered 403 Forbidden with reason "storageQuotaExceeded"
+2025-08-31 16:10:38,144 - ERROR - Erro ao fazer upload para Google Drive: <HttpError 403 when requesting https://www.googleapis.com/upload/drive/v3/files?fields=id%2CwebViewLink%2CwebContentLink&alt=json&uploadType=resumable returned "Service Accounts do not have storage quota. Leverage shared drives (https://developers.google.com/workspace/drive/api/guides/about-shareddrives), or use OAuth delegation (http://support.google.com/a/answer/7281227) instead.". Details: "[{'message': 'Service Accounts do not have storage quota. Leverage shared drives (https://developers.google.com/workspace/drive/api/guides/about-shareddrives), or use OAuth delegation (http://support.google.com/a/answer/7281227) instead.', 'domain': 'usageLimits', 'reason': 'storageQuotaExceeded'}]">
+2025-08-31 16:10:38,144 - ERROR - Falha no upload para Google Drive
+2025-08-31 16:10:38,145 - INFO - Arquivo temporário removido
+2025-08-31 16:10:38,265 - INFO - Conexão com email fechada
+2025-08-31 16:17:06,870 - INFO - === INICIANDO UPLOAD DICON.PDF ===
+2025-08-31 16:24:44,535 - INFO - === INICIANDO UPLOAD DICON.PDF ===
+2025-08-31 16:44:00,349 - INFO - === INICIANDO UPLOAD DICON.PDF ===
+2025-08-31 16:44:11,483 - INFO - "GET /?state=UN3hBJ99EjC3rjCA6cPmcdPwPFJVEz&code=4/0AVMBsJhrAsWjZUKNscMTc3Ru3jz96aLOsNn3yz3Mf3RfCZ5y9vAjt2s0UszsIj6tVKPWhw&scope=https://www.googleapis.com/auth/drive.file HTTP/1.1" 200 65
+2025-08-31 16:44:12,257 - INFO - file_cache is only supported with oauth2client<4.0.0
+2025-08-31 16:44:13,831 - INFO - Pasta 'DICON_PDFs' criada (ID: 1xvqzdn8nAGtalUTaG_AnUAsuEV2Fz3Un)
+2025-08-31 16:44:13,831 - INFO - Conexão com Google Drive configurada com sucesso!
+2025-08-31 16:44:13,833 - INFO - Conectando ao servidor de email...
+2025-08-31 16:44:14,813 - INFO - Conexão com email estabelecida com sucesso!
+2025-08-31 16:44:15,053 - INFO - Encontrados 210 emails na caixa de entrada
+2025-08-31 16:44:15,054 - INFO - Verificando os últimos 100 emails...
+2025-08-31 16:44:15,652 - INFO - [ENCONTRADO] Email com DICON.PDF encontrado!
+2025-08-31 16:44:15,652 - INFO -    Assunto: ESTOQUE ATUALIZADO - DICON 
+2025-08-31 16:44:15,653 - INFO -    Data: Fri, 29 Aug 2025 08:45:37 -0300
+2025-08-31 16:44:15,653 - INFO -    De: <faturamentoqueimados@vilogrio.com.br>
+2025-08-31 16:44:15,656 - INFO - DICON.PDF baixado: C:\Users\danie\AppData\Local\Temp\tmp4zi_nugj.pdf
+2025-08-31 16:44:15,656 - INFO - Tamanho do arquivo: 103,844 bytes (101.4 KB)
+2025-08-31 16:44:15,958 - INFO - Criando novo arquivo...
+2025-08-31 16:44:17,586 - INFO - [SUCESSO] DICON.PDF enviado para Google Drive com sucesso!
+2025-08-31 16:44:17,586 - INFO - ID do arquivo: 1aYxA0YE2xDYyKKh5n3udx1T7dVkZ9Fxr
+2025-08-31 16:44:17,587 - INFO - Link de visualização: https://drive.google.com/file/d/1aYxA0YE2xDYyKKh5n3udx1T7dVkZ9Fxr/view?usp=drivesdk
+2025-08-31 16:44:17,587 - INFO - Link de download: https://drive.google.com/uc?id=1aYxA0YE2xDYyKKh5n3udx1T7dVkZ9Fxr&export=download
+2025-08-31 16:44:20,220 - INFO - Arquivo configurado para acesso público
+2025-08-31 16:44:20,220 - INFO - === UPLOAD CONCLUÍDO COM SUCESSO ===
+2025-08-31 16:44:20,221 - INFO - Arquivo temporário removido
+2025-08-31 16:44:20,346 - INFO - Conexão com email fechada
+2025-08-31 16:45:44,770 - INFO - === INICIANDO UPLOAD DICON.PDF ===
+2025-08-31 16:45:44,773 - INFO - file_cache is only supported with oauth2client<4.0.0
+2025-08-31 16:45:45,596 - INFO - Pasta 'DICON_PDFs' encontrada (ID: 1xvqzdn8nAGtalUTaG_AnUAsuEV2Fz3Un)
+2025-08-31 16:45:45,597 - INFO - Conexão com Google Drive configurada com sucesso!
+2025-08-31 16:45:45,597 - INFO - Conectando ao servidor de email...
+2025-08-31 16:45:46,342 - INFO - Conexão com email estabelecida com sucesso!
+2025-08-31 16:45:46,581 - INFO - Encontrados 210 emails na caixa de entrada
+2025-08-31 16:45:46,581 - INFO - Verificando os últimos 100 emails...
+2025-08-31 16:45:47,181 - INFO - [ENCONTRADO] Email com DICON.PDF encontrado!
+2025-08-31 16:45:47,181 - INFO -    Assunto: ESTOQUE ATUALIZADO - DICON 
+2025-08-31 16:45:47,181 - INFO -    Data: Fri, 29 Aug 2025 08:45:37 -0300
+2025-08-31 16:45:47,182 - INFO -    De: <faturamentoqueimados@vilogrio.com.br>
+2025-08-31 16:45:47,184 - INFO - DICON.PDF baixado: C:\Users\danie\AppData\Local\Temp\tmps76k96k_.pdf
+2025-08-31 16:45:47,185 - INFO - Tamanho do arquivo: 103,844 bytes (101.4 KB)
+2025-08-31 16:45:47,483 - INFO - Arquivo existente encontrado, será atualizado
+2025-08-31 16:45:47,491 - INFO - Atualizando arquivo existente...
+2025-08-31 16:45:49,300 - INFO - [SUCESSO] DICON.PDF enviado para Google Drive com sucesso!
+2025-08-31 16:45:49,300 - INFO - ID do arquivo: 1aYxA0YE2xDYyKKh5n3udx1T7dVkZ9Fxr
+2025-08-31 16:45:49,301 - INFO - Link de visualização: None
+2025-08-31 16:45:49,301 - INFO - Link de download: None
+2025-08-31 16:45:51,582 - INFO - Arquivo configurado para acesso público
+2025-08-31 16:45:51,583 - INFO - === UPLOAD CONCLUÍDO COM SUCESSO ===
+2025-08-31 16:45:51,584 - INFO - Arquivo temporário removido
+2025-08-31 16:45:51,704 - INFO - Conexão com email fechada
+2025-08-31 16:46:25,431 - INFO - === INICIANDO UPLOAD DICON.PDF ===
+2025-08-31 16:46:25,435 - INFO - file_cache is only supported with oauth2client<4.0.0
+2025-08-31 16:46:26,222 - INFO - Pasta 'DICON_PDFs' encontrada (ID: 1xvqzdn8nAGtalUTaG_AnUAsuEV2Fz3Un)
+2025-08-31 16:46:26,223 - INFO - Conexão com Google Drive configurada com sucesso!
+2025-08-31 16:46:26,223 - INFO - Conectando ao servidor de email...
+2025-08-31 16:46:27,112 - INFO - Conexão com email estabelecida com sucesso!
+2025-08-31 16:46:27,352 - INFO - Encontrados 210 emails na caixa de entrada
+2025-08-31 16:46:27,352 - INFO - Verificando os últimos 100 emails...
+2025-08-31 16:46:27,955 - INFO - [ENCONTRADO] Email com DICON.PDF encontrado!
+2025-08-31 16:46:27,956 - INFO -    Assunto: ESTOQUE ATUALIZADO - DICON 
+2025-08-31 16:46:27,956 - INFO -    Data: Fri, 29 Aug 2025 08:45:37 -0300
+2025-08-31 16:46:27,956 - INFO -    De: <faturamentoqueimados@vilogrio.com.br>
+2025-08-31 16:46:27,959 - INFO - DICON.PDF baixado: C:\Users\danie\AppData\Local\Temp\tmpoepri674.pdf
+2025-08-31 16:46:27,959 - INFO - Tamanho do arquivo: 103,844 bytes (101.4 KB)
+2025-08-31 16:46:28,302 - INFO - Arquivo existente encontrado, será atualizado
+2025-08-31 16:46:28,310 - INFO - Atualizando arquivo existente...
+2025-08-31 16:46:30,278 - INFO - [SUCESSO] DICON.PDF enviado para Google Drive com sucesso!
+2025-08-31 16:46:30,279 - INFO - ID do arquivo: 1aYxA0YE2xDYyKKh5n3udx1T7dVkZ9Fxr
+2025-08-31 16:46:30,279 - INFO - Link de visualização: None
+2025-08-31 16:46:30,279 - INFO - Link de download: None
+2025-08-31 16:46:31,957 - INFO - Arquivo configurado para acesso público
+2025-08-31 16:46:31,958 - INFO - === UPLOAD CONCLUÍDO COM SUCESSO ===
+2025-08-31 16:46:31,958 - INFO - Arquivo temporário removido
+2025-08-31 16:46:32,076 - INFO - Conexão com email fechada
+2025-08-31 16:49:56,170 - INFO - === INICIANDO UPLOAD DICON.PDF ===
+2025-08-31 16:49:56,175 - INFO - file_cache is only supported with oauth2client<4.0.0
+2025-08-31 16:49:57,007 - INFO - Pasta 'DICON_PDFs' encontrada (ID: 1xvqzdn8nAGtalUTaG_AnUAsuEV2Fz3Un)
+2025-08-31 16:49:57,008 - INFO - Conexão com Google Drive configurada com sucesso!
+2025-08-31 16:49:57,008 - INFO - Conectando ao servidor de email...
+2025-08-31 16:49:57,943 - INFO - Conexão com email estabelecida com sucesso!
+2025-08-31 16:49:58,183 - INFO - Encontrados 210 emails na caixa de entrada
+2025-08-31 16:49:58,183 - INFO - Verificando os últimos 100 emails...
+2025-08-31 16:49:58,778 - INFO - [ENCONTRADO] Email com DICON.PDF encontrado!
+2025-08-31 16:49:58,778 - INFO -    Assunto: ESTOQUE ATUALIZADO - DICON 
+2025-08-31 16:49:58,778 - INFO -    Data: Fri, 29 Aug 2025 08:45:37 -0300
+2025-08-31 16:49:58,778 - INFO -    De: <faturamentoqueimados@vilogrio.com.br>
+2025-08-31 16:49:58,781 - INFO - DICON.PDF baixado: C:\Users\danie\AppData\Local\Temp\tmpyfp4qcly.pdf
+2025-08-31 16:49:58,781 - INFO - Tamanho do arquivo: 103,844 bytes (101.4 KB)
+2025-08-31 16:49:59,095 - INFO - Arquivo existente encontrado, será atualizado
+2025-08-31 16:49:59,105 - INFO - Atualizando arquivo existente...
+2025-08-31 16:50:01,098 - INFO - [SUCESSO] DICON.PDF enviado para Google Drive com sucesso!
+2025-08-31 16:50:01,098 - INFO - ID do arquivo: 1aYxA0YE2xDYyKKh5n3udx1T7dVkZ9Fxr
+2025-08-31 16:50:01,098 - INFO - Link de visualização: None
+2025-08-31 16:50:01,099 - INFO - Link de download: None
+2025-08-31 16:50:03,134 - INFO - Arquivo configurado para acesso público
+2025-08-31 16:50:03,134 - INFO - === UPLOAD CONCLUÍDO COM SUCESSO ===
+2025-08-31 16:50:03,135 - INFO - Arquivo temporário removido
+2025-08-31 16:50:03,255 - INFO - Conexão com email fechada
+2025-08-31 16:50:26,683 - INFO - === INICIANDO UPLOAD DICON.PDF ===
+2025-08-31 16:50:26,686 - INFO - file_cache is only supported with oauth2client<4.0.0
+2025-08-31 16:50:27,445 - INFO - Pasta 'DICON_PDFs' encontrada (ID: 1xvqzdn8nAGtalUTaG_AnUAsuEV2Fz3Un)
+2025-08-31 16:50:27,446 - INFO - Conexão com Google Drive configurada com sucesso!
+2025-08-31 16:50:27,446 - INFO - Conectando ao servidor de email...
+2025-08-31 16:50:28,222 - INFO - Conexão com email estabelecida com sucesso!
+2025-08-31 16:50:28,461 - INFO - Encontrados 210 emails na caixa de entrada
+2025-08-31 16:50:28,461 - INFO - Verificando os últimos 100 emails...
+2025-08-31 16:50:29,065 - INFO - [ENCONTRADO] Email com DICON.PDF encontrado!
+2025-08-31 16:50:29,065 - INFO -    Assunto: ESTOQUE ATUALIZADO - DICON 
+2025-08-31 16:50:29,065 - INFO -    Data: Fri, 29 Aug 2025 08:45:37 -0300
+2025-08-31 16:50:29,065 - INFO -    De: <faturamentoqueimados@vilogrio.com.br>
+2025-08-31 16:50:29,068 - INFO - DICON.PDF baixado: C:\Users\danie\AppData\Local\Temp\tmpnttdgbcw.pdf
+2025-08-31 16:50:29,068 - INFO - Tamanho do arquivo: 103,844 bytes (101.4 KB)
+2025-08-31 16:50:29,400 - INFO - Arquivo existente encontrado, será atualizado
+2025-08-31 16:50:29,409 - INFO - Atualizando arquivo existente...
+2025-08-31 16:50:31,587 - INFO - [SUCESSO] DICON.PDF enviado para Google Drive com sucesso!
+2025-08-31 16:50:31,587 - INFO - ID do arquivo: 1aYxA0YE2xDYyKKh5n3udx1T7dVkZ9Fxr
+2025-08-31 16:50:31,587 - INFO - Link de visualização: None
+2025-08-31 16:50:31,588 - INFO - Link de download: None
+2025-08-31 16:50:33,732 - INFO - Arquivo configurado para acesso público
+2025-08-31 16:50:33,733 - INFO - === UPLOAD CONCLUÍDO COM SUCESSO ===
+2025-08-31 16:50:33,734 - INFO - Arquivo temporário removido
+2025-08-31 16:50:33,854 - INFO - Conexão com email fechada
+2025-08-31 16:51:49,232 - INFO - === INICIANDO UPLOAD DICON.PDF ===
+2025-08-31 16:51:49,235 - INFO - file_cache is only supported with oauth2client<4.0.0
+2025-08-31 16:51:50,034 - INFO - Pasta 'DICON_PDFs' encontrada (ID: 1xvqzdn8nAGtalUTaG_AnUAsuEV2Fz3Un)
+2025-08-31 16:51:50,034 - INFO - Conexão com Google Drive configurada com sucesso!
+2025-08-31 16:51:50,034 - INFO - Conectando ao servidor de email...
+2025-08-31 16:51:50,861 - INFO - Conexão com email estabelecida com sucesso!
+2025-08-31 16:51:51,100 - INFO - Encontrados 210 emails na caixa de entrada
+2025-08-31 16:51:51,100 - INFO - Verificando os últimos 100 emails...
+2025-08-31 16:51:51,704 - INFO - [ENCONTRADO] Email com DICON.PDF encontrado!
+2025-08-31 16:51:51,704 - INFO -    Assunto: ESTOQUE ATUALIZADO - DICON 
+2025-08-31 16:51:51,704 - INFO -    Data: Fri, 29 Aug 2025 08:45:37 -0300
+2025-08-31 16:51:51,704 - INFO -    De: <faturamentoqueimados@vilogrio.com.br>
+2025-08-31 16:51:51,707 - INFO - DICON.PDF baixado: C:\Users\danie\AppData\Local\Temp\tmpk9knqivg.pdf
+2025-08-31 16:51:51,707 - INFO - Tamanho do arquivo: 103,844 bytes (101.4 KB)
+2025-08-31 16:51:52,136 - INFO - Arquivo existente encontrado, será atualizado
+2025-08-31 16:51:52,146 - INFO - Atualizando arquivo existente...
+2025-08-31 16:51:54,011 - INFO - [SUCESSO] DICON.PDF enviado para Google Drive com sucesso!
+2025-08-31 16:51:54,012 - INFO - ID do arquivo: 1aYxA0YE2xDYyKKh5n3udx1T7dVkZ9Fxr
+2025-08-31 16:51:54,012 - INFO - Link de visualização: None
+2025-08-31 16:51:54,012 - INFO - Link de download: None
+2025-08-31 16:51:56,236 - INFO - Arquivo configurado para acesso público
+2025-08-31 16:51:56,236 - INFO - === UPLOAD CONCLUÍDO COM SUCESSO ===
+2025-08-31 16:51:56,237 - INFO - Arquivo temporário removido
+2025-08-31 16:51:56,356 - INFO - Conexão com email fechada

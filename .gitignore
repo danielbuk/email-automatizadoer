@@ -1,0 +1,23 @@
+# Credenciais e tokens
+google_credentials.json
+oauth_credentials.json
+token.pickle
+CREDENCIAIS_GOOGLE.txt
+client_secret_*.json
+
+# Logs
+*.log
+
+# Arquivos temporários
+*.tmp
+*.temp
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.env
